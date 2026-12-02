@@ -1,4 +1,3 @@
-
 body {
     font-family: "Manrope", sans-serif;
     font-weight: 400;
@@ -19,9 +18,6 @@ nav {
     font-family: "Manrope", sans-serif;
     font-weight: 500;
 }
-
-
-
 
 html {
     scroll-behavior: smooth;
