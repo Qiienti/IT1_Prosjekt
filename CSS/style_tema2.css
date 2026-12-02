@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 body {
     font-family: "Manrope", sans-serif;
@@ -27,6 +32,7 @@ html {
     scroll-behavior: smooth;
     background-color: #24003D;
 }
+
 details {
     background-color: #741CAF;
     color: #F5F7FA;
@@ -40,6 +46,7 @@ summary {
     font-size: 20px;
     font-weight: bold;
 }
+
  details:hover {
      color: #00E600;
      cursor: crosshair;
@@ -54,36 +61,68 @@ details p {
 
 
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+
 
 nav {
     position: sticky;
     top: 0;
     z-index: 100;
     display: flex;
-    justify-content: flex-end;
-    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
     padding: 1rem 2rem;
     background-color: #0f172a;
 }
 
 nav a {
-    color:#00E600;
+    color: #FFFFFF;
     text-decoration: none;
     font-size: 1.2rem;
     padding: 0.5rem 1rem;
     border-radius: 0.5rem;
-    transition: 0.5s;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 nav a:hover {
     background-color: #00E600;
     color: #0f172a;
+}
 
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.home-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    transition: opacity 0.2s;
+}
+
+.home-hover {
+    position: absolute;
+    opacity: 0;
+}
+
+nav a.home-link:hover {
+    background-color: transparent;
+}
+
+.home-link:hover .home-default {
+    opacity: 0;
+}
+
+.home-link:hover .home-hover {
+    opacity: 1;
 }
 
 
