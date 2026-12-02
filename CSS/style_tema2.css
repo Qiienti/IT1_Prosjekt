@@ -19,6 +19,9 @@ nav {
     font-weight: 500;
 }
 
+
+
+
 html {
     scroll-behavior: smooth;
     background-color: #24003D;
@@ -28,7 +31,7 @@ details {
     color: #F5F7FA;
     padding: 20px;
     border-radius: 10px;
-    margin-bottom: 15px;
+    margin: 1rem auto;
 }
 
 summary {
@@ -36,10 +39,10 @@ summary {
     font-size: 20px;
     font-weight: bold;
 }
- details:hover {
-     color: #00E600;
-     cursor: crosshair;
- }
+details:hover {
+    color: #00E600;
+    cursor: pointer;
+}
 
 details p {
     color: #FFFFFF;
@@ -61,26 +64,288 @@ nav {
     top: 0;
     z-index: 100;
     display: flex;
-    justify-content: flex-end;
-    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
     padding: 1rem 2rem;
     background-color: #0f172a;
 }
 
 nav a {
-    color:#00E600;
+    color: #FFFFFF;
     text-decoration: none;
     font-size: 1.2rem;
     padding: 0.5rem 1rem;
     border-radius: 0.5rem;
-    transition: 0.5s;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 nav a:hover {
     background-color: #00E600;
     color: #0f172a;
+}
 
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.home-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    transition: opacity 0.2s;
+}
+
+.home-hover {
+    position: absolute;
+    opacity: 0;
+}
+
+nav a.home-link:hover {
+    background-color: transparent;
+}
+
+.home-link:hover .home-default {
+    opacity: 0;
+}
+
+.home-link:hover .home-hover {
+    opacity: 1;
 }
 
 
 
+
+
+.hero {
+    min-height: 100vh;
+    padding: 5rem 2rem;
+    text-align: center;
+
+    background:
+            radial-gradient(
+                    ellipse at 50% 60%,
+                    rgba(170, 73, 251, 0.5),
+                    transparent 55%
+            ),
+            linear-gradient(
+                    135deg,
+                    #000000,
+                    #24003D,
+                    #741CAF
+            );
+}
+
+.hero h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    margin-top: 1rem;
+}
+
+.hero h3 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    color: #FFFFFF
+
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 65rem;
+    margin: 4rem auto 0;
+}
+
+.glass-card {
+    padding: 2rem;
+    text-align: left;
+
+    background: rgba(255, 255, 255, 0.10);
+    border: 0.0625rem solid rgba(255, 255, 255, 0.25);
+    border-radius: 1rem;
+
+    backdrop-filter: blur(1rem);
+
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card-icon {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.glass-card h2 {
+    color: #00E600;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.glass-card p {
+    color: #FFFFFF;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+
+/* animasjon fra https://prismic.io/blog/css-hover-effects*/
+
+
+.glass-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+
+    background: linear-gradient(
+            0deg,
+            transparent,
+            transparent 30%,
+            rgba(170, 73, 251, 0.3)
+    );
+
+    transform: rotate(-45deg);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.glass-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 1.25rem rgba(170, 73, 251, 0.5);
+}
+
+.glass-card:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translateY(100%);
+}
+
+.glass-card h2,
+.glass-card p {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+.intro {
+    background-color: #F0E8F5;
+    color: #000000;
+    padding: 5rem 3rem;
+}
+
+.intro h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.intro p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    max-width: 45rem;
+}
+
+
+
+
+.problemstilling {
+    background-color: #24003D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 6rem 2rem;
+}
+
+.problemstilling h2 {
+    font-family: "Space Grotesk", sans-serif;
+    color: #00E600;
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.problemstilling p {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    line-height: 1.5;
+    max-width: 55rem;
+    margin: 0 auto;
+
+}
+
+
+.problemstilling details {
+    width: 100%;
+    margin: 0;
+    padding: 1.5rem;
+    text-align: left;
+    background-color: #3C1857;
+    border: 0.0625rem solid #805299;
+    border-radius: 0.75rem;
+}
+
+.problemstilling details p {
+    font-size: 1rem;
+    color: #FFFFFF;
+    line-height: 1.6;
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.problemstilling summary {
+    font-size: 1.125rem;
+    color: #FFFFFF;
+}
+
+.problemstilling .cards {
+    margin-top: 2rem;
+    align-items: start;
+}
+
+.problemstilling details:hover {
+    border-color: #AA49FB;
+}
+
+
+
+
+
+
+
+
+
+.bunn {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+    background-color: #0f172a;
+}
+
+.bunn a {
+    color: #00E600;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: 0.5s;
+}
+
+.bunn a:hover {
+    background-color: #00E600;
+    color: black;
+}
