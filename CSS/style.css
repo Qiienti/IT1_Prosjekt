@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 body {
     font-family: "Manrope", sans-serif;
@@ -9,14 +14,10 @@ h1 {
     font-weight: 700;
 }
 
-h2, h3 {
+h2,
+h3 {
     font-family: "Manrope", sans-serif;
     font-weight: 700;
-}
-
-nav {
-    font-family: "Manrope", sans-serif;
-    font-weight: 500;
 }
 
 nav {
@@ -24,19 +25,29 @@ nav {
     top: 0;
     z-index: 100;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 1rem;
     padding: 1rem 2rem;
     background-color: #0f172a;
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
 }
 
 nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: #FFFFFF;
     text-decoration: none;
     font-size: 1.2rem;
     padding: 0.5rem 1rem;
     border-radius: 0.5rem;
+    flex: 1;
     transition: background-color 0.3s, color 0.3s;
+}
+
+nav section {
+    flex: 4;
 }
 
 nav a:hover {
@@ -82,46 +93,96 @@ nav a.home-link:hover {
 }
 
 .barer {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  max-width: 850px;
-  margin: 3rem auto;
-  padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1.5rem;
+    margin-bottom: 2rem;
 }
- 
+
 .bar {
-  display: flex;             /* Legger bilde og tekst side om side */
-  align-items: center;       /* Sentrerer innholdet vertikalt */
-  gap: 1.5rem;               /* Luft mellom bildet og teksten */
-  background-color: #0f172a;
-  color: white;
-  text-decoration: none;
-  padding: 1.25rem;
-  border-radius: 0.75rem;
-  border: 2px solid transparent;
-  transition: transform 0.2s, border-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: #0f172a;
+    color: white;
+    text-decoration: none;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    border: 2px solid transparent;
+    transition: transform 0.2s, border-color 0.2s;
 }
- 
+
 .bar img {
-  width: 140px;              /* Fast bredde på bildet */
-  height: 100px;             /* Fast høyde på bildet */
-  object-fit: cover;         /* Klipper bildet pent uten å strekke det */
-  border-radius: 0.5rem;
-  flex-shrink: 0;            /* Hindrer at bildet blir klemt sammen av lang tekst */
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    flex-shrink: 0;
 }
- 
+
+.bar-tekst {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
 .bar-tekst h2 {
-  margin: 0 0 0.4rem 0;
-  color: #00E600;
+    color: #00E600;
+    height: auto;
 }
- 
+
 .bar-tekst p {
-  margin: 0;
-  color: #e2e8f0;
+    color: #e2e8f0;
 }
- 
+
 .bar:hover {
-  transform: translateY(-3px);
-  border-color: #00E600;
+    transform: translateY(-3px);
+    border-color: #00E600;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    height: 7rem;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    height: 7rem;
+}
+
+.bunn {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+    background-color: #0f172a;
+}
+
+.bunn a {
+    color: #00E600;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: 0.5s;
+}
+
+.bunn a:hover {
+    background-color: #00E600;
+    color: black;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
 }
