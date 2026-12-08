@@ -59,6 +59,7 @@ details p {
     padding: 0;
 }
 
+
 nav {
     position: sticky;
     top: 0;
@@ -129,7 +130,7 @@ nav a.home-link:hover {
     min-height: 100vh;
     padding: 5rem 2rem;
     text-align: center;
-
+    /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/radial-gradient */
     background:
             radial-gradient(
                     ellipse at 50% 60%,
@@ -146,7 +147,7 @@ nav a.home-link:hover {
 
 .hero h1 {
     font-family: "Space Grotesk", sans-serif;
-    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-size: 6vw;
     margin-top: 1rem;
 }
 
@@ -168,11 +169,11 @@ nav a.home-link:hover {
 .glass-card {
     padding: 2rem;
     text-align: left;
-
+    /* https://www.w3schools.com/css/css_colors_rgb.asp */
     background: rgba(255, 255, 255, 0.10);
-    border: 0.0625rem solid rgba(255, 255, 255, 0.25);
+    border: 0.06rem solid rgba(255, 255, 255, 0.25);
     border-radius: 1rem;
-
+    /* https://www.w3schools.com/cssref/css3_pr_backdrop-filter.php */
     backdrop-filter: blur(1rem);
 
     position: relative;
@@ -202,8 +203,6 @@ nav a.home-link:hover {
 
 
 /* animasjon fra https://prismic.io/blog/css-hover-effects*/
-
-
 .glass-card::before {
     content: "";
     position: absolute;
@@ -228,6 +227,7 @@ nav a.home-link:hover {
 .glass-card:hover {
     transform: scale(1.05);
     box-shadow: 0 0 1.25rem rgba(170, 73, 251, 0.5);
+    border:  0.15rem solid rgba(0, 230, 0, 0.25);
 }
 
 .glass-card:hover::before {
@@ -255,10 +255,17 @@ nav a.home-link:hover {
     margin-bottom: 1.5rem;
 }
 
+.intro h3 {
+    font-size: 1.4rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
 .intro p {
-    font-size: 1.125rem;
+    font-size: 1.1rem;
     line-height: 1.8;
     max-width: 45rem;
+    margin-bottom: 1rem;
 }
 
 
@@ -279,7 +286,7 @@ nav a.home-link:hover {
 }
 
 .problemstilling p {
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-size: 3vw;
     line-height: 1.5;
     max-width: 55rem;
     margin: 0 auto;
@@ -293,7 +300,7 @@ nav a.home-link:hover {
     padding: 1.5rem;
     text-align: left;
     background-color: #3C1857;
-    border: 0.0625rem solid #805299;
+    border: 0.06rem solid #805299;
     border-radius: 0.75rem;
 }
 
@@ -306,7 +313,7 @@ nav a.home-link:hover {
 }
 
 .problemstilling summary {
-    font-size: 1.125rem;
+    font-size: 1.1rem;
     color: #FFFFFF;
 }
 
@@ -316,12 +323,383 @@ nav a.home-link:hover {
 }
 
 .problemstilling details:hover {
-    border-color: #AA49FB;
+    border-color: #00E600;
 }
 
 
 
 
+
+
+.regler {
+    background-color: #F0E8F5;
+    color: #000000;
+    padding: 5rem 3rem;
+}
+
+.regler h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.regler > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 45rem;
+}
+
+.lov-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 2rem;
+    max-width: 70rem;
+    margin: 3rem auto 0;
+}
+
+.lov-cards article {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    border: 0.06rem solid #D1B7E2;
+    border-radius: 1rem;
+    padding: 2rem;
+    position: relative;
+}
+
+.lov-cards h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.lov-cards p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.lov-cards a {
+    color: #741CAF;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.lov-cards a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+.for-mot {
+    background-color: #1A102C;
+    color: #FFFFFF;
+    padding: 5rem 3rem;
+}
+
+.for-mot h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.for-mot > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 70rem;
+    margin-bottom: 3rem;
+}
+
+.for-mot > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 70rem;
+    margin: 0 auto;
+}
+
+.for-mot article {
+    flex: 1 1 20rem;
+    min-width: 0;
+    padding: 2rem;
+    background-color: #24003D;
+    border-radius: 1rem;
+}
+
+.for {
+    border-left: 0.25rem solid #00E600;
+}
+
+.mot {
+    border-left: 0.25rem solid #741CAF;
+}
+
+.for h3 {
+    color: #00E600;
+}
+
+.mot h3 {
+    color: #741CAF;
+}
+
+.for-mot h3 {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+
+.for-mot h4 {
+    font-size: 1.15rem;
+    margin: 1.75rem 0 0.75rem;
+}
+
+.for-mot article p {
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 1rem;
+}
+
+.for-mot a {
+    color: #00E600;
+    font-weight: 700;
+}
+
+
+
+
+.ansvar {
+    background-color: #F0E8F5;
+    color: #000000;
+    padding: 5rem 3rem;
+}
+
+.ansvar h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.ansvar h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.ansvar p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 65rem;
+    margin-bottom: 1.5rem;
+}
+
+.ansvar a {
+    color: #741CAF;
+    font-weight: 700;
+}
+
+
+.steg {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 65rem;
+    margin: 3rem auto;
+}
+
+.steg article {
+    display: flex;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #D1B7E2;
+}
+
+.nummer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: #24003D;
+    color: #00E600;
+    border-radius: 0.75rem;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.eksempel {
+    background-color: #FFFFFF;
+    border: 1px solid #D1B7E2;
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 60rem;
+    margin: 2rem auto 3rem;
+}
+
+.eksempel div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #24003D;
+    color: #FFFFFF;
+    min-height: 10rem;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+
+
+.eksempel iframe {
+    display: block;
+    margin: 0 auto;
+    width: 60%;
+    height: 40vh;
+}
+
+
+
+.ki-merke {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ki-merke img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+
+
+.drøfting {
+    background-color: #24003D;
+    color: #FFFFFF;
+    padding: 5rem 3rem;
+    border-bottom: 0.02rem solid #D1B7E2;
+}
+
+.drøfting h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.drøfting h3 {
+    font-size: 1.1rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.drøfting p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 45rem;
+    margin-bottom: 1rem;
+}
+
+
+
+.drøfting  div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+.drøfting article {
+    flex: 1 1 30rem;
+    min-width: 0;
+    margin: 0;
+}
+
+.drøfting img {
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
+    border-radius: 1rem;
+}
+
+
+
+
+
+.konklusjon {
+    background-color: #24003D;
+    color: #FFFFFF;
+    padding: 5rem 3rem;
+}
+
+.konklusjon h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #00E600;
+}
+
+.konklusjon p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 45rem;
+    margin: 0 auto 1.5rem;
+}
+
+.konklusjon .glass-card {
+    max-width: 60rem;
+    margin: 3rem auto 0;
+    text-align: center;
+}
+
+.konklusjon .glass-card p {
+    font-size: 1.75rem;
+    font-weight: 700;
+    max-width: none;
+    margin: 0;
+}
+
+
+
+
+
+
+
+.kilder {
+    background-color: #F0E8F5;
+    color: #000000;
+    padding: 5rem 3rem;
+}
+
+.kilder h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.kilder p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.kilder ol {
+    max-width: 65rem;
+    padding-left: 2rem;
+}
+
+.kilder li {
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.kilder a {
+    color: #741CAF;
+    font-weight: 700;
+}
+
+.kilder a:hover {
+    color: #00E600;
+}
 
 
 
@@ -349,3 +727,12 @@ nav a.home-link:hover {
     background-color: #00E600;
     color: black;
 }
+
+
+
+
+
+
+
+
+
