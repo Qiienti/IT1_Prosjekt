@@ -93,7 +93,15 @@ body {
 
 p {
   color: #0f172a;
-  margin-bottom: 10rem;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1rem;
+
 }
 
 h1 {
