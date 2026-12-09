@@ -146,9 +146,9 @@ nav {
 }
 
 .bar {
-  display: flex;             /* Legger bilde og tekst side om side */
-  align-items: center;       /* Sentrerer innholdet vertikalt */
-  gap: 1.5rem;               /* Luft mellom bildet og teksten */
+  display: flex;           
+  align-items: center;      
+  gap: 1.5rem;              
   background-color: #0f172a;
   color: white;
   text-decoration: none;
@@ -159,11 +159,11 @@ nav {
 }
 
 .bar img {
-  width: 140px;              /* Fast bredde på bildet */
-  height: 100px;             /* Fast høyde på bildet */
-  object-fit: cover;         /* Klipper bildet pent uten å strekke det */
+  width: 140px;           
+  height: 100px;           
+  object-fit: cover;       
   border-radius: 0.5rem;
-  flex-shrink: 0;            /* Hindrer at bildet blir klemt sammen av lang tekst */
+  flex-shrink: 0;           
 }
 
 .bar-tekst h2 {
